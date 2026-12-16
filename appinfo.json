@@ -1,38 +1,23 @@
 {
-    "appKeys": {
-        "APPMSG_ACTION": 1,
-        "DAY_OFFSET": 3,
-        "DISABLE_SHAKE": 2
-    },
-    "capabilities": [
-        "configurable"
-    ],
-    "companyName": "ttv69",
-    "longName": "Snow Fall Time 2",
-    "projectType": "native",
-    "resources": {
-        "media": [
-            {
-                "file": "images/snowflake_icon.png",
-                "menuIcon": true,
-                "name": "SNOWFLAKE",
-                "type": "png"
-            },
-            {
-                "file": "images/house2.png",
-                "name": "IMAGE_BKGND_2",
-                "type": "png"
-            }
-        ]
-    },
-    "sdkVersion": "3",
-    "shortName": "SnowFall2",
-    "targetPlatforms": [
-        "basalt"
-    ],
-    "uuid": "dbc76cd6-0e0f-41d6-b7a3-02039596d917",
-    "versionLabel": "2.6",
-    "watchapp": {
-        "watchface": true
-    }
+  "appKeys": {},
+  "capabilities": [
+    ""
+  ],
+  "companyName": "viperwave",
+  "longName": "SnowglobeTime",
+  "projectType": "native",
+  "resources": {
+    "media": []
+  },
+  "shortName": "Snowglobe",
+  "uuid": "7b94712e-dbe8-4676-969c-1523259699c8",
+  "versionCode": 1,
+  "versionLabel": "1.0",
+  "watchapp": {
+    "watchface": true
+  },
+  "targetPlatforms": [
+    "emery",
+  ],
+  "sdkVersion": "3"
 }
