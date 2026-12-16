@@ -1,10 +1,8 @@
-SnowTime for Pebble
+SnowglobeTime for Pebble Time 2 (Emery)
 
-(C) 2014-2015 TTV
+Original (C) 2014-2015 TTV
+(C) 2026 Viperwave
 
-V2.0
+V1.0
 
-30-Nov-2015
-
-Twitter : @TTV69
-Web : http://cleggo.co.uk
+2026-12-16

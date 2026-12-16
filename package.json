@@ -1,0 +1,55 @@
+{
+  "name": "SnowglobeTime",
+  "author": "dan",
+  "version": "1.0",
+  "private": true,
+  "keywords": [
+    "pebble-app"
+  ],
+  "dependencies": {
+    "@rebble/clay": "^1.1.0"
+  },
+  "pebble": {
+    "sdkVersion": "3",
+    "targetPlatforms": [
+      "emery"
+    ],
+    "enableMultiJS": true,
+    "capabilities": [
+      "configurable"
+    ],
+    "projectType": "native",
+    "displayName": "Snowglobe Time",
+    "uuid": "dbc76cd6-0e0f-41d6-b7a3-02039596d917",
+    "watchapp": {
+      "watchface": true,
+      "hiddenApp": false,
+      "onlyShownOnCommunication": false
+    },
+    "resources": {
+      "media": [
+        {
+          "file": "images/snowflake_icon.png",
+          "menuIcon": true,
+          "name": "SNOWFLAKE",
+          "type": "png"
+        },
+        {
+          "file": "images/house7.png",
+          "name": "IMAGE_BKGND_2",
+          "type": "bitmap"
+        },
+        {
+          "file": "images/candleTop2.png",
+          "name": "IMAGE_CNDL_1",
+          "type": "bitmap"
+        }
+      ]
+    },
+    "messageKeys": {
+      "APPMSG_ACTION": 1,
+      "DAY_OFFSET": 3,
+      "DISABLE_SHAKE": 2
+    }
+  }
+}
